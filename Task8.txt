@@ -1,0 +1,42 @@
+Research VPN Encryption and Privacy Features
+
+ProtonVPN uses:
+
+AES-256 encryption (industry standard).
+
+Secure Core routing (traffic goes through privacy-friendly countries).
+
+No-log policy (they don’t store browsing data).
+
+OpenVPN & WireGuard protocols for strong security.
+
+
+
+
+Summary: VPN Benefits and Limitations
+
+Virtual Private Networks (VPNs) are tools that encrypt internet traffic and mask the user's IP address, enhancing privacy and bypassing geographical restrictions. Free VPNs like ProtonVPN offer a basic level of protection without cost, making them accessible for casual users.
+
+Benefits include:
+
+Increased online privacy and anonymity
+
+Protection on public Wi-Fi
+
+Bypassing geo-restrictions and censorship
+
+Encryption of all traffic from your device
+
+Limitations include:
+
+Free plans often have limited speed and server options
+
+VPNs don’t make you completely anonymous (especially if logged into accounts)
+
+Some services may log your data (especially untrusted free VPNs)
+
+Not all websites allow VPN access (e.g., Netflix blocks some VPNs)
+
+
+
+In conclusion, while VPNs offer important privacy protections, users should choose reputable providers and understand the limitations, especially when using free services.
